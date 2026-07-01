@@ -1,0 +1,76 @@
+[
+  {
+    "subj_id": "chi",
+    "condition": "experiment",
+    "episode": 0,
+    "run": 0,
+    "trial": 0,
+    "trial_seq_type": 0.0,
+    "correct_dim": 0,
+    "stim_seq": [
+      2,
+      1,
+      0,
+      3,
+      4,
+      5
+    ],
+    "action_seq": [
+      3,
+      1,
+      1,
+      2,
+      0,
+      2
+    ],
+    "key_answer": "2",
+    "key_press": "2",
+    "rt": 4.0791171666642185,
+    "correct": true,
+    "reward": true,
+    "timeout": false,
+    "wrong_key": false,
+    "trial_start": 1776727834.015907,
+    "trial_end": 1776727838.8062952,
+    "feedback_time": 1776727838.0957792,
+    "ITI_start_time": 1776727832.797735,
+    "trial_ITI_duration": 1.2
+  },
+  {
+    "subj_id": "chi",
+    "condition": "experiment",
+    "episode": 0,
+    "run": 0,
+    "trial": 1,
+    "trial_seq_type": 0.0,
+    "correct_dim": 0,
+    "stim_seq": [
+      2,
+      3,
+      4,
+      5,
+      1,
+      0
+    ],
+    "action_seq": [
+      3,
+      2,
+      0,
+      2,
+      3,
+      1
+    ],
+    "key_answer": "2",
+    "key_press": "2",
+    "rt": 0.4401358750037616,
+    "correct": true,
+    "reward": true,
+    "timeout": false,
+    "wrong_key": false,
+    "trial_start": 1776727839.765835,
+    "trial_end": 1776727840.9229598,
+    "feedback_time": 1776727840.2067058,
+    "ITI_start_time": 1776727838.806339,
+    "trial_ITI_duration": 0.9473684210526316
+  }
+]

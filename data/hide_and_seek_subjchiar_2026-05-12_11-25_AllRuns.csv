@@ -1,0 +1,5 @@
+subj_id,condition,episode,run,trial,trial_seq_type,correct_dim,stim_seq,action_seq,key_answer,key_press,rt,correct,reward,timeout,wrong_key,trial_start,trial_end,feedback_time,ITI_start_time,trial_ITI_duration
+chiar,experiment,0,0,0,0,0,"[2, 5, 0, 3, 1, 4]","[0, 1, 3, 3, 2, 2]",1,1,1.305801166658057,True,True,False,False,1778610333.0632849,1778610335.0792809,1778610334.369715,1778610331.885371,1.1578947368421053
+chiar,experiment,0,0,1,0,0,"[3, 5, 2, 1, 0, 4]","[2, 1, 3, 0, 0, 2]",3,3,1.0754432916583028,True,True,False,False,1778610336.1710222,1778610337.962582,1778610337.247135,1778610335.079336,1.0736842105263158
+chiar,experiment,0,0,2,0,0,"[2, 3, 0, 4, 5, 1]","[0, 2, 3, 0, 1, 2]",1,1,0.5960836666927207,True,True,False,False,1778610338.86258,1778610340.171202,1778610339.459264,1778610337.9626172,0.8842105263157896
+chiar,experiment,0,0,3,0,0,"[5, 2, 4, 1, 3, 0]","[0, 1, 0, 3, 2, 3]",1,1,0.6518196666729636,True,True,False,False,1778610341.172456,1778610342.537586,1778610341.824956,1778610340.171242,0.9894736842105263

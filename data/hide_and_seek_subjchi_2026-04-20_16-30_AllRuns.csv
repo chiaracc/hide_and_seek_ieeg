@@ -1,0 +1,3 @@
+subj_id,condition,episode,run,trial,trial_seq_type,correct_dim,stim_seq,action_seq,key_answer,key_press,rt,correct,reward,timeout,wrong_key,trial_start,trial_end,feedback_time,ITI_start_time,trial_ITI_duration
+chi,experiment,0,0,0,0.0,0,"[2, 1, 0, 3, 4, 5]","[3, 1, 1, 2, 0, 2]",2,2,4.0791171666642185,True,True,False,False,1776727834.015907,1776727838.8062952,1776727838.0957792,1776727832.797735,1.2
+chi,experiment,0,0,1,0.0,0,"[2, 3, 4, 5, 1, 0]","[3, 2, 0, 2, 3, 1]",2,2,0.4401358750037616,True,True,False,False,1776727839.765835,1776727840.9229598,1776727840.2067058,1776727838.806339,0.9473684210526316

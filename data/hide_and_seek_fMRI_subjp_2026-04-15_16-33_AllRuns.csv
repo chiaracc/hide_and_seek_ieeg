@@ -1,0 +1,11 @@
+subj_id,condition,episode,run,trial,trial_seq_type,correct_dim,stim_seq,action_seq,pumpkin_counts,correct_key,key_press,rt,correct,reward,timeout,wrong_key,trial_start,feedback_time,iti
+p,pre_pre_practice,practice,,0,,3,"[0, 1, 2, 3, 4, 5]","[3, 2, 0, 1, 3, 1]",None,2,2,3.269550833334506,True,True,False,False,1776296009.099047,1776296012.369341,1.0
+p,pre_pre_practice,practice,,1,,3,"[0, 1, 2, 3, 4, 5]","[1, 0, 2, 3, 1, 3]",None,4,2,1.2301139166675057,False,False,False,False,1776296013.1990972,1776296015.207644,0.1
+p,pre_pre_practice,practice,,2,,3,"[0, 1, 2, 3, 4, 5]","[1, 2, 0, 2, 3, 0]",None,3,3,1.2057633750000605,True,True,False,False,1776296017.940542,1776296019.949205,2.0
+p,pre_pre_practice,practice,,3,,3,"[0, 1, 2, 3, 4, 5]","[1, 1, 3, 2, 3, 0]",None,3,3,1.4572070416670613,True,True,False,False,1776296024.1825438,1776296026.1909509,3.5
+p,pre_pre_practice,practice,,4,,3,"[0, 1, 2, 3, 4, 5]","[3, 1, 3, 0, 0, 2]",None,1,1,0.9502941666669358,True,True,False,False,1776296030.423838,1776296032.4325628,3.5
+p,pre_pre_practice,practice,,5,,3,"[0, 1, 2, 3, 4, 5]","[3, 3, 2, 0, 1, 2]",None,1,1,0.7892436249994716,True,True,False,False,1776296038.665631,1776296040.674111,5.5
+p,pre_pre_practice,practice,,6,,3,"[0, 1, 2, 3, 4, 5]","[1, 3, 1, 3, 0, 2]",None,4,4,1.1978295000008075,True,True,False,False,1776296041.507326,1776296043.515734,0.1
+p,pre_pre_practice,practice,,7,,3,"[0, 1, 2, 3, 4, 5]","[2, 1, 0, 0, 2, 3]",None,1,1,0.9563031249999767,True,True,False,False,1776296045.749046,1776296047.757411,1.5
+p,pre_practice,practice,,0,,3,None,"[2, 2, 1, 0, 3, 1]",None,1,1,1.4852070416673087,True,True,False,False,1776296051.423907,1776296053.4324732,1.0
+p,pre_practice,practice,,1,,3,None,"[2, 0, 0, 3, 1, 1]",None,4,2,1.397789874999944,False,False,False,False,1776296055.16513,1776296057.174174,1.0

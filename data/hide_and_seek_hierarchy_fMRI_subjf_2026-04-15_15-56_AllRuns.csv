@@ -1,0 +1,11 @@
+subj_id,condition,episode,run,trial,trial_seq_type,correct_dim,stim_seq,action_seq,pumpkin_counts,correct_key,key_press,rt,correct,reward,timeout,wrong_key,trial_start,feedback_time,iti
+f,pre_pre_practice,practice,,0,,1,"[0, 1, 2, 3, 4, 5]","[3, 2, 0, 1, 1, 0]","[3, 2, 1, 4]",1,1,1.1847355416675782,True,True,False,False,1776293800.775378,1776293802.7843368,2.0
+f,pre_pre_practice,practice,,1,,1,"[0, 1, 2, 3, 4, 5]","[2, 0, 1, 1, 2, 3]","[2, 3, 1, 4]",2,2,0.9028642916673562,True,True,False,False,1776293806.0171251,1776293808.025792,2.5
+f,pre_pre_practice,practice,,2,,1,"[0, 1, 2, 3, 4, 5]","[3, 2, 3, 2, 1, 0]","[1, 2, 3, 4]",3,3,1.043296625000039,True,True,False,False,1776293811.258668,1776293813.267644,2.5
+f,pre_pre_practice,practice,,3,,1,"[0, 1, 2, 3, 4, 5]","[1, 0, 0, 3, 2, 2]","[1, 2, 3, 4]",1,1,0.8790591249999125,True,True,False,False,1776293817.500642,1776293819.509054,3.5
+f,pre_pre_practice,practice,,4,,1,"[0, 1, 2, 3, 4, 5]","[0, 3, 2, 1, 3, 0]","[4, 1, 3, 2]",2,2,0.8111709166669243,True,True,False,False,1776293820.342252,1776293822.350701,0.1
+f,pre_pre_practice,practice,,5,,1,"[0, 1, 2, 3, 4, 5]","[1, 3, 3, 0, 0, 2]","[2, 1, 3, 4]",4,4,1.029785875000016,True,True,False,False,1776293829.0838258,1776293831.092292,6.0
+f,pre_pre_practice,practice,,6,,1,"[0, 1, 2, 3, 4, 5]","[0, 0, 1, 3, 3, 2]","[3, 1, 2, 4]",3,3,1.0955601249997926,True,True,False,False,1776293833.8258061,1776293835.83393,2.0
+f,pre_pre_practice,practice,,7,,1,"[0, 1, 2, 3, 4, 5]","[3, 1, 0, 0, 2, 1]","[4, 2, 1, 3]",2,2,0.9581114583343151,True,True,False,False,1776293836.667231,1776293838.6755,0.1
+f,pre_practice,practice,,0,,1,None,"[0, 3, 1, 2, 3, 1]","[4, 3, 2, 1]",1,3,2.8052160833321977,False,False,False,False,1776293842.058753,1776293844.864608,1.0
+f,pre_practice,practice,,1,,1,None,"[3, 0, 2, 2, 3, 1]","[2, 4, 1, 3]",2,2,0.8466669999997976,True,True,False,False,1776293850.0932322,1776293852.100467,4.5

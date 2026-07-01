@@ -1,0 +1,12 @@
+{
+  "subj_id": "d",
+  "img_order": [
+    5,
+    4,
+    3,
+    6,
+    2,
+    1
+  ],
+  "trial_seq_file": "trial_seqs/45.json"
+}
